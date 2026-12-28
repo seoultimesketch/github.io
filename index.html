@@ -218,22 +218,22 @@
               <span class="text-[11px] px-2 py-0.5 rounded-full border border-accentLight/30 text-accentLight">예시 · 수정 가능</span>
             </div>
             <p class="text-sm text-inkSoft font-light">
-              서울특별시 서대문구 일대 한옥·주택가 감성 골목 (상세 주소는 추후 안내 예정)
+              서울특별시 서대문구 독립문로 31-6, 한옥
             </p>
           </div>
 
           <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 text-sm text-inkSoft font-light border-t md:border-t-0 md:border-l border-line pt-4 md:pt-0 md:pl-8">
             <div>
               <span class="block text-xs text-accentLight mb-1">평일 (화–금)</span>
-              <span class="text-ink">13:00 – 20:00</span>
+              <span class="text-ink">12:00 – 18:00</span>
             </div>
             <div>
-              <span class="block text-xs text-accentLight mb-1">주말 (토–일)</span>
-              <span class="text-ink">12:00 – 19:00</span>
+              <span class="block text-xs text-accentLight mb-1">주말 (토)</span>
+              <span class="text-ink">13:00 – 18:00</span>
             </div>
             <div>
               <span class="block text-xs text-accentLight mb-1">정기 휴무</span>
-              <span class="text-ink">매주 월요일</span>
+              <span class="text-ink">매주 일,월요일</span>
             </div>
           </div>
         </div>
@@ -288,60 +288,11 @@
             모임 참여 및 공간 대관
           </h2>
           <p class="text-sm text-inkSoft font-light leading-relaxed">
-            아래 항목을 남겨주시면 확인 후 안내 메시지를 보내드립니다.
+            아래 인스타그램 혹은 이메일로 문의 주세요.
           </p>
         </div>
 
-        <form id="reservation-form" class="bg-paper border border-line rounded-2xl p-6 sm:p-10 space-y-6 shadow-[0_8px_30px_rgba(38,35,32,0.03)] reveal">
-          <!-- 신청 구분 -->
-          <div>
-            <label for="res-type" class="block text-xs tracking-wide text-accent mb-2">신청 구분 <span class="text-accentLight">*</span></label>
-            <select id="res-type" name="type" required class="w-full px-4 py-3 rounded-lg bg-paperDark/40 border border-line text-sm text-ink focus:outline-none focus:border-accent transition-colors">
-              <option value="독서모임 참여">독서모임 참여</option>
-              <option value="비경쟁 독서토론">비경쟁 독서토론</option>
-              <option value="낙서과외">낙서과외</option>
-              <option value="공간 대관">공간 대관</option>
-            </select>
-          </div>
-
-          <!-- 프로그램 선택 & 희망 날짜 -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div>
-              <label for="res-program" class="block text-xs tracking-wide text-accent mb-2">프로그램 선택 <span class="text-accentLight">*</span></label>
-              <select id="res-program" name="program" required class="w-full px-4 py-3 rounded-lg bg-paperDark/40 border border-line text-sm text-ink focus:outline-none focus:border-accent transition-colors">
-                <!-- JS에서 구분에 따라 옵션 갱신 -->
-              </select>
-            </div>
-            <div>
-              <label for="res-date" class="block text-xs tracking-wide text-accent mb-2">희망 날짜 <span class="text-accentLight">*</span></label>
-              <input id="res-date" name="date" type="date" required class="w-full px-4 py-3 rounded-lg bg-paperDark/40 border border-line text-sm text-ink focus:outline-none focus:border-accent transition-colors" />
-            </div>
-          </div>
-
-          <!-- 이름 & 연락처 -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div>
-              <label for="res-name" class="block text-xs tracking-wide text-accent mb-2">이름 <span class="text-accentLight">*</span></label>
-              <input id="res-name" name="name" type="text" required placeholder="성함 또는 별칭" class="w-full px-4 py-3 rounded-lg bg-paperDark/40 border border-line text-sm text-ink placeholder:text-accentLight/60 focus:outline-none focus:border-accent transition-colors" />
-            </div>
-            <div>
-              <label for="res-contact" class="block text-xs tracking-wide text-accent mb-2">연락처 <span class="text-accentLight">*</span></label>
-              <input id="res-contact" name="contact" type="text" required placeholder="010-0000-0000 또는 이메일" class="w-full px-4 py-3 rounded-lg bg-paperDark/40 border border-line text-sm text-ink placeholder:text-accentLight/60 focus:outline-none focus:border-accent transition-colors" />
-            </div>
-          </div>
-
-          <!-- 남기실 말씀 -->
-          <div>
-            <label for="res-message" class="block text-xs tracking-wide text-accent mb-2">남기실 말씀</label>
-            <textarea id="res-message" name="message" rows="4" placeholder="참여 동기나 대관 시 궁금한 점을 편하게 적어주세요." class="w-full px-4 py-3 rounded-lg bg-paperDark/40 border border-line text-sm text-ink placeholder:text-accentLight/60 focus:outline-none focus:border-accent transition-colors resize-none"></textarea>
-          </div>
-
-          <div class="pt-2">
-            <button type="submit" class="w-full py-3.5 rounded-full bg-accent text-paper text-sm tracking-wide hover:bg-ink transition-colors duration-300">
-              신청 내용 남기기
-            </button>
-          </div>
-        </form>
+       
       </div>
     </section>
 
@@ -362,15 +313,15 @@
 
             <!-- 소셜·문의 버튼 -->
             <div class="flex flex-wrap gap-2.5">
-              <button type="button" data-copy="instagram.com/seoul_draws_time" class="copy-btn px-4 py-2.5 rounded-full border border-line bg-paper text-xs text-inkSoft hover:border-accent hover:text-ink transition-colors flex items-center gap-2">
+              <button type="button" data-copy="instagram.com/seoul.timesketch" class="copy-btn px-4 py-2.5 rounded-full border border-line bg-paper text-xs text-inkSoft hover:border-accent hover:text-ink transition-colors flex items-center gap-2">
                 <span>인스타그램</span>
                 <span class="text-accentLight text-[10px]">복사</span>
               </button>
-              <button type="button" data-copy="blog.naver.com/seoul_draws_time" class="copy-btn px-4 py-2.5 rounded-full border border-line bg-paper text-xs text-inkSoft hover:border-accent hover:text-ink transition-colors flex items-center gap-2">
+              <button type="button" data-copy="blog.naver.com/neobooba" class="copy-btn px-4 py-2.5 rounded-full border border-line bg-paper text-xs text-inkSoft hover:border-accent hover:text-ink transition-colors flex items-center gap-2">
                 <span>블로그</span>
                 <span class="text-accentLight text-[10px]">복사</span>
               </button>
-              <button type="button" data-copy="hello@seouldrawstime.kr" class="copy-btn px-4 py-2.5 rounded-full border border-line bg-paper text-xs text-inkSoft hover:border-accent hover:text-ink transition-colors flex items-center gap-2">
+              <button type="button" data-copy="seoul.timesketch@gmail.com" class="copy-btn px-4 py-2.5 rounded-full border border-line bg-paper text-xs text-inkSoft hover:border-accent hover:text-ink transition-colors flex items-center gap-2">
                 <span>이메일</span>
                 <span class="text-accentLight text-[10px]">복사</span>
               </button>
@@ -382,11 +333,12 @@
             <div>
               <h3 class="font-serif text-base text-ink mb-2">오시는 길</h3>
               <p class="text-sm text-inkSoft font-light leading-relaxed">
-                서울특별시 서대문구 일대 <span class="text-xs text-accentLight">(예시 주소 — 실제 주소로 수정 가능)</span>
+                서울특별시 서대문구 독립문로 31-6, 한옥
               </p>
               <p class="text-xs text-accentLight font-light mt-1.5 leading-relaxed">
-                지하철역에서 도보 8~10분 거리, 조용한 주택가 골목 안쪽에 자리해 있습니다.
+                지하철(3호선 독립문, 5호선 서대문)에서 도보 8~10분 영천시장 골목에 자리해 있습니다.
                 주차 공간이 따로 마련되어 있지 않아 가급적 대중교통 이용을 권장합니다.
+                혹은 독립문 문화공원 공영주차장을 이용해주세요.
               </p>
             </div>
 
@@ -396,16 +348,16 @@
               <div>
                 <h4 class="font-serif text-sm text-ink mb-2">운영 시간</h4>
                 <ul class="space-y-1 text-inkSoft text-xs sm:text-sm">
-                  <li>화 – 금 : 13:00 – 20:00</li>
-                  <li>토 – 일 : 12:00 – 19:00</li>
-                  <li class="text-accentLight">월요일 정기 휴무</li>
+                  <li>화 – 금 : 12:00 – 18:00</li>
+                  <li>토 : 13:00 – 18:00</li>
+                  <li class="text-accentLight">일,월요일 정기 휴무</li>
                 </ul>
               </div>
               <div>
                 <h4 class="font-serif text-sm text-ink mb-2">문의 안내</h4>
                 <ul class="space-y-1 text-inkSoft text-xs sm:text-sm">
-                  <li>이메일 : hello@seouldrawstime.kr</li>
-                  <li>인스타 : @seoul_draws_time</li>
+                  <li>이메일 : seoul.timesketch@gmail.com</li>
+                  <li>인스타 : @seoul.timesketch</li>
                   <li class="text-accentLight">모임 중에는 답변이 늦을 수 있습니다.</li>
                 </ul>
               </div>
@@ -458,15 +410,15 @@
     const scheduleItems = [
       {
         category: 'open',
-        dayTime: '화 – 금 · 13:00 – 20:00',
+        dayTime: '화 – 토',
         title: 'OPEN (자유 열람 및 책방 운영)',
-        desc: '조용히 책을 고르고, 작은 테이블에 앉아 준비된 문장들을 천천히 읽어보실 수 있습니다.',
+        desc: '조용히 책을 고르고, 작은 테이블에 앉아 준비된 문장들을 천천히 읽어보실 수 있습니다. 프로그램 운영중에는 이용이 어렵습니다',
         status: '상시',
         statusClass: 'bg-paperDark text-accent border-line'
       },
       {
         category: 'group',
-        dayTime: '수요일 · 19:30 – 21:30',
+        dayTime: '목요일 · 10:00 – 12:00',
         title: '느슨한 독서모임',
         desc: '각자 좋아하는 책을 한 권씩 가져와, 부담 없이 밑줄과 감상을 나누는 저녁 모임입니다.',
         status: '모집중',
@@ -474,15 +426,15 @@
       },
       {
         category: 'group',
-        dayTime: '목요일 · 19:30 – 21:30',
+        dayTime: '매달 마지막 금요일(혹은 목요일) · 10:15 – 12:30',
         title: '인문 고전 독서모임',
-        desc: '오래된 고전을 한 챕터씩 함께 읽으며 지금 우리의 삶에 닿는 질문을 차분히 찾아봅니다.',
+        desc: '강유원 작가님의 <인문 고전 강의> 속 오래된 고전을 한 권씩 함께 읽으며 지금 우리의 삶에 닿는 질문을 차분히 찾아봅니다.',
         status: '모집중',
         statusClass: 'bg-accent/10 text-accent border-accent/25'
       },
       {
         category: 'group',
-        dayTime: '토요일 · 15:00 – 17:00',
+        dayTime: '한 달에 한 번 토요일 · 10:30 – 12:30',
         title: '비경쟁 독서토론',
         desc: '이기고 지는 논쟁 대신, 다른 시선을 경청하며 생각을 넓혀가는 평화로운 대화 시간입니다.',
         status: '모집중',
@@ -490,7 +442,7 @@
       },
       {
         category: 'class',
-        dayTime: '일요일 · 14:00 – 16:00',
+        dayTime: '화/목요일 · 오후,저녁 시간 협의 가능',
         title: '낙서과외',
         desc: '잘 그리지 않아도 괜찮습니다. 연필과 펜을 들고 머릿속에 떠오른 생각과 풍경을 기록합니다.',
         status: '예약가능',
@@ -498,9 +450,9 @@
       },
       {
         category: 'class',
-        dayTime: '월요일 · 시간 협의',
+        dayTime: '상시 · 시간 협의',
         title: '대관',
-        desc: '소규모 독서모임, 북토크, 조용한 워크숍을 위해 책방 공간을 온전히 비워드립니다.',
+        desc: '소규모 독서모임, 북토크, 유튜브 및 상업 촬영을 위해 책방 공간을 온전히 비워드립니다.',
         status: '예약가능',
         statusClass: 'bg-paper text-inkSoft border-accentLight/40'
       }
